@@ -1,0 +1,11 @@
+method,lang,n_labels,seed,n,auroc,auroc_lo,auroc_hi,acc@0.5,tpr@1%fpr,mean p(AI) human,mean p(AI) AI
+Adapter only (no Russian init),lv,10,0,400,0.828,0.785,0.868,0.5,0.085,0.406,0.41
+Adapter only (no Russian init),lv,20,0,400,0.675,0.624,0.721,0.642,0.115,0.505,0.525
+Adapter only (no Russian init),lv,50,0,400,0.706,0.657,0.755,0.5,0.115,0.471,0.475
+Adapter only (no Russian init),lv,100,0,400,0.885,0.854,0.914,0.5,0.33,0.476,0.487
+Adapter only (no Russian init),lv,500,0,400,0.998,0.996,1.0,0.978,0.955,0.043,0.983
+Adapter only (no Russian init),lt,10,0,400,0.746,0.695,0.794,0.5,0.075,0.514,0.517
+Adapter only (no Russian init),lt,20,0,400,0.737,0.684,0.79,0.728,0.045,0.465,0.55
+Adapter only (no Russian init),lt,50,0,400,0.811,0.765,0.852,0.5,0.065,0.448,0.455
+Adapter only (no Russian init),lt,100,0,400,0.944,0.916,0.968,0.762,0.215,0.47,0.502
+Adapter only (no Russian init),lt,500,0,400,0.997,0.993,0.999,0.968,0.925,0.068,0.993

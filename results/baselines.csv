@@ -1,0 +1,6 @@
+method,lang,n_labels,seed,n,auroc,auroc_lo,auroc_hi,acc@0.5,tpr@1%fpr,mean p(AI) human,mean p(AI) AI
+Baseline,ru,0,0,2382,0.938,0.923,0.952,0.923,0.453,0.338,0.937
+Baseline,lv,0,0,400,0.696,0.645,0.747,0.5,0.005,0.933,0.965
+Translation + Baseline,lv,0,0,400,0.736,0.688,0.785,0.51,0.015,0.956,0.992
+Baseline,lt,0,0,400,0.654,0.598,0.703,0.505,0.01,0.913,0.951
+Translation + Baseline,lt,0,0,400,0.816,0.773,0.854,0.522,0.095,0.932,0.992

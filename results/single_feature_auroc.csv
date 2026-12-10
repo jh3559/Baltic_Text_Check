@@ -1,0 +1,13 @@
+lang,feature,auroc,higher means
+lv,Punctuation per Word,0.885,human
+lv,Average Sentence Length,0.786,AI
+lv,Connective Ratio,0.762,AI
+lv,Adjective Ratio,0.712,AI
+lv,Depth of Nest,0.801,AI
+lv,Average Word Length,0.764,AI
+lt,Punctuation per Word,0.936,human
+lt,Average Sentence Length,0.828,AI
+lt,Connective Ratio,0.777,AI
+lt,Adjective Ratio,0.887,AI
+lt,Depth of Nest,0.748,AI
+lt,Average Word Length,0.868,AI

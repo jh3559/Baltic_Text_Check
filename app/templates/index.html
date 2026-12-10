@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baltic Text Check</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <nav class="nav">
+    <span class="brand">Baltic Text Check</span>
+    <a href="{{ form_url }}" target="_blank" rel="noopener">Give feedback</a>
+  </nav>
+
+  <main>
+    <header class="hero">
+      <h1>Was this written by AI?</h1>
+      <p>Paste a Latvian or Lithuanian text to see how likely it is to be <span class="nowrap">AI-generated</span>,
+         and which features of the writing point each way.</p>
+    </header>
+
+    <section class="panel">
+      <div class="segmented" role="radiogroup" aria-label="Language of the text">
+        <button type="button" class="seg active" data-lang="lv" role="radio" aria-checked="true">Latvian</button>
+        <button type="button" class="seg" data-lang="lt" role="radio" aria-checked="false">Lithuanian</button>
+      </div>
+
+      <textarea id="text" rows="9" placeholder="Paste a text of at least 20 words"></textarea>
+
+      <div class="row">
+        <span id="count" class="muted">0 characters</span>
+        <button id="analyze" class="primary" type="button">Analyze text</button>
+      </div>
+      <p id="error" class="error" role="alert" hidden></p>
+    </section>
+
+    <section id="result" class="panel result" hidden aria-live="polite">
+      <div class="score">
+        <span id="pct" class="pct">–</span>
+        <div>
+          <p id="verdict" class="verdict"></p>
+          <p class="muted">chance the text is <span class="nowrap">AI-written</span></p>
+        </div>
+      </div>
+
+      <div class="gauge" aria-hidden="true">
+        <div class="track"><span id="marker" class="marker"></span></div>
+        <div class="ends"><span>Human</span><span>AI</span></div>
+      </div>
+
+      <dl class="parts">
+        <div><dt>Neural text model</dt><dd id="text-part"></dd></div>
+        <div><dt>Linguistic features</dt><dd id="feat-part"></dd></div>
+      </dl>
+
+      <h2>What drove this score</h2>
+      <p class="muted lead">Each bar shows how much a feature of this text pushed the score toward
+         human-written (left) or AI-written (right), compared with typical texts.</p>
+      <ol id="drivers" class="drivers"></ol>
+      <div class="axis" aria-hidden="true"><span></span><div><span>Toward human</span><span>Toward AI</span></div></div>
+
+      <p id="cut-note" class="muted small" hidden>Only the first 20,000 characters were analyzed.</p>
+    </section>
+
+    <p class="note">
+      <strong>This is an estimate, not proof.</strong>
+      Detectors make mistakes, especially on short, edited or translated texts, so never use the score
+      as the only evidence against someone. Texts are analyzed in memory and are not stored.
+    </p>
+  </main>
+
+  <footer>
+    <p>An independent work project at Princeton University.</p>
+    <p><a href="{{ form_url }}" target="_blank" rel="noopener">Tell us how it worked for you</a></p>
+  </footer>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

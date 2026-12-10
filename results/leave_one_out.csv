@@ -1,0 +1,73 @@
+method,lang,n_labels,seed,n,auroc,auroc_lo,auroc_hi,acc@0.5,tpr@1%fpr,mean p(AI) human,mean p(AI) AI
+Features only (no Punctuation per Word),lv,10,0,400,0.889,0.856,0.917,0.815,0.34,0.46,0.585
+Features only (no Punctuation per Word),lv,20,0,400,0.859,0.824,0.893,0.752,0.115,0.412,0.561
+Features only (no Punctuation per Word),lv,50,0,400,0.86,0.824,0.895,0.802,0.04,0.384,0.629
+Features only (no Punctuation per Word),lv,100,0,400,0.884,0.849,0.916,0.787,0.025,0.327,0.68
+Features only (no Punctuation per Word),lv,500,0,400,0.889,0.856,0.919,0.785,0.175,0.279,0.726
+Joint fusion (no Punctuation per Word),lv,10,0,400,0.915,0.883,0.941,0.85,0.185,0.358,0.879
+Features only (no Average Sentence Length),lv,10,0,400,0.918,0.891,0.942,0.85,0.345,0.443,0.597
+Features only (no Average Sentence Length),lv,20,0,400,0.916,0.887,0.94,0.858,0.23,0.382,0.596
+Features only (no Average Sentence Length),lv,50,0,400,0.93,0.903,0.953,0.875,0.2,0.314,0.678
+Features only (no Average Sentence Length),lv,100,0,400,0.949,0.926,0.968,0.88,0.29,0.25,0.737
+Features only (no Average Sentence Length),lv,500,0,400,0.952,0.93,0.969,0.885,0.42,0.191,0.788
+Joint fusion (no Average Sentence Length),lv,10,0,400,0.926,0.895,0.95,0.845,0.195,0.334,0.883
+Features only (no Connective Ratio),lv,10,0,400,0.879,0.845,0.91,0.812,0.12,0.456,0.566
+Features only (no Connective Ratio),lv,20,0,400,0.889,0.855,0.919,0.807,0.145,0.393,0.57
+Features only (no Connective Ratio),lv,50,0,400,0.915,0.885,0.941,0.83,0.08,0.317,0.662
+Features only (no Connective Ratio),lv,100,0,400,0.931,0.904,0.954,0.86,0.105,0.265,0.715
+Features only (no Connective Ratio),lv,500,0,400,0.933,0.907,0.955,0.853,0.135,0.21,0.746
+Joint fusion (no Connective Ratio),lv,10,0,400,0.913,0.88,0.94,0.853,0.08,0.332,0.867
+Features only (no Adjective Ratio),lv,10,0,400,0.911,0.882,0.939,0.835,0.22,0.463,0.593
+Features only (no Adjective Ratio),lv,20,0,400,0.928,0.902,0.951,0.86,0.23,0.423,0.591
+Features only (no Adjective Ratio),lv,50,0,400,0.943,0.919,0.964,0.887,0.315,0.325,0.648
+Features only (no Adjective Ratio),lv,100,0,400,0.941,0.917,0.962,0.873,0.265,0.276,0.727
+Features only (no Adjective Ratio),lv,500,0,400,0.947,0.924,0.966,0.88,0.325,0.215,0.776
+Joint fusion (no Adjective Ratio),lv,10,0,400,0.912,0.88,0.941,0.84,0.11,0.356,0.885
+Features only (no Depth of Nest),lv,10,0,400,0.91,0.88,0.935,0.835,0.3,0.447,0.588
+Features only (no Depth of Nest),lv,20,0,400,0.909,0.879,0.935,0.848,0.16,0.385,0.589
+Features only (no Depth of Nest),lv,50,0,400,0.927,0.9,0.95,0.873,0.335,0.314,0.671
+Features only (no Depth of Nest),lv,100,0,400,0.951,0.929,0.969,0.892,0.41,0.253,0.724
+Features only (no Depth of Nest),lv,500,0,400,0.954,0.933,0.971,0.885,0.455,0.196,0.783
+Joint fusion (no Depth of Nest),lv,10,0,400,0.919,0.885,0.944,0.848,0.18,0.338,0.874
+Features only (no Average Word Length),lv,10,0,400,0.895,0.864,0.923,0.825,0.08,0.439,0.568
+Features only (no Average Word Length),lv,20,0,400,0.912,0.883,0.938,0.85,0.16,0.382,0.592
+Features only (no Average Word Length),lv,50,0,400,0.927,0.898,0.951,0.873,0.06,0.307,0.669
+Features only (no Average Word Length),lv,100,0,400,0.945,0.921,0.965,0.89,0.335,0.255,0.726
+Features only (no Average Word Length),lv,500,0,400,0.947,0.923,0.966,0.892,0.45,0.206,0.777
+Joint fusion (no Average Word Length),lv,10,0,400,0.917,0.884,0.943,0.855,0.195,0.328,0.862
+Features only (no Punctuation per Word),lt,10,0,400,0.935,0.907,0.959,0.873,0.075,0.401,0.549
+Features only (no Punctuation per Word),lt,20,0,400,0.933,0.902,0.956,0.87,0.095,0.351,0.614
+Features only (no Punctuation per Word),lt,50,0,400,0.936,0.906,0.96,0.885,0.145,0.321,0.698
+Features only (no Punctuation per Word),lt,100,0,400,0.934,0.904,0.957,0.877,0.185,0.287,0.731
+Features only (no Punctuation per Word),lt,500,0,400,0.936,0.906,0.959,0.882,0.17,0.244,0.775
+Joint fusion (no Punctuation per Word),lt,10,0,400,0.956,0.932,0.975,0.89,0.235,0.238,0.643
+Features only (no Average Sentence Length),lt,10,0,400,0.95,0.924,0.97,0.895,0.18,0.39,0.554
+Features only (no Average Sentence Length),lt,20,0,400,0.948,0.921,0.968,0.877,0.215,0.33,0.624
+Features only (no Average Sentence Length),lt,50,0,400,0.961,0.94,0.978,0.902,0.34,0.286,0.731
+Features only (no Average Sentence Length),lt,100,0,400,0.964,0.944,0.98,0.915,0.395,0.249,0.773
+Features only (no Average Sentence Length),lt,500,0,400,0.969,0.951,0.982,0.912,0.57,0.185,0.837
+Joint fusion (no Average Sentence Length),lt,10,0,400,0.965,0.944,0.981,0.895,0.355,0.233,0.649
+Features only (no Connective Ratio),lt,10,0,400,0.964,0.941,0.981,0.885,0.315,0.392,0.546
+Features only (no Connective Ratio),lt,20,0,400,0.964,0.942,0.981,0.915,0.335,0.341,0.621
+Features only (no Connective Ratio),lt,50,0,400,0.97,0.949,0.985,0.93,0.41,0.274,0.717
+Features only (no Connective Ratio),lt,100,0,400,0.97,0.95,0.985,0.922,0.44,0.235,0.769
+Features only (no Connective Ratio),lt,500,0,400,0.972,0.954,0.985,0.93,0.56,0.175,0.832
+Joint fusion (no Connective Ratio),lt,10,0,400,0.974,0.955,0.988,0.915,0.67,0.231,0.694
+Features only (no Adjective Ratio),lt,10,0,400,0.945,0.919,0.967,0.875,0.08,0.397,0.545
+Features only (no Adjective Ratio),lt,20,0,400,0.942,0.916,0.965,0.877,0.075,0.347,0.606
+Features only (no Adjective Ratio),lt,50,0,400,0.96,0.936,0.979,0.907,0.19,0.3,0.699
+Features only (no Adjective Ratio),lt,100,0,400,0.962,0.938,0.98,0.905,0.275,0.271,0.75
+Features only (no Adjective Ratio),lt,500,0,400,0.963,0.941,0.981,0.907,0.315,0.199,0.824
+Joint fusion (no Adjective Ratio),lt,10,0,400,0.961,0.938,0.978,0.895,0.33,0.246,0.648
+Features only (no Depth of Nest),lt,10,0,400,0.955,0.929,0.975,0.895,0.09,0.382,0.558
+Features only (no Depth of Nest),lt,20,0,400,0.952,0.926,0.973,0.892,0.105,0.323,0.631
+Features only (no Depth of Nest),lt,50,0,400,0.964,0.941,0.981,0.915,0.185,0.274,0.735
+Features only (no Depth of Nest),lt,100,0,400,0.966,0.944,0.982,0.91,0.23,0.236,0.78
+Features only (no Depth of Nest),lt,500,0,400,0.969,0.949,0.984,0.917,0.335,0.177,0.841
+Joint fusion (no Depth of Nest),lt,10,0,400,0.965,0.942,0.982,0.902,0.235,0.217,0.648
+Features only (no Average Word Length),lt,10,0,400,0.936,0.907,0.96,0.88,0.09,0.407,0.549
+Features only (no Average Word Length),lt,20,0,400,0.937,0.908,0.961,0.875,0.115,0.339,0.609
+Features only (no Average Word Length),lt,50,0,400,0.956,0.93,0.975,0.895,0.22,0.289,0.717
+Features only (no Average Word Length),lt,100,0,400,0.957,0.933,0.976,0.9,0.28,0.253,0.767
+Features only (no Average Word Length),lt,500,0,400,0.962,0.94,0.979,0.902,0.37,0.197,0.83
+Joint fusion (no Average Word Length),lt,10,0,400,0.965,0.944,0.982,0.92,0.5,0.266,0.75
